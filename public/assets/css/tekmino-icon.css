@@ -1,0 +1,175 @@
+/* Tekmino icons mapped to Bootstrap Icons */
+
+[class^="tji-"],
+[class*=" tji-"] {
+	font-family: "bootstrap-icons" !important;
+	speak: never;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* Hearts & UI */
+.tji-heart:before { content: "\f417"; }
+.tji-eyes-open:before { content: "\f341"; }
+.tji-cart:before { content: "\f242"; }
+.tji-download:before { content: "\f30a"; }
+.tji-star:before { content: "\f586"; }
+.tji-window:before { content: "\f620"; }
+.tji-percent:before { content: "\f4d1"; }
+
+/* Quotes */
+.tji-quote:before { content: "\f6b0"; }
+.tji-quote-2:before { content: "\f6b0"; }
+
+/* Arrows - bold */
+.tji-arrow-bold-left:before { content: "\f12f"; }
+.tji-arrow-bold-right:before { content: "\f138"; }
+
+/* Arrows - style 5 (chevron) */
+.tji-arrow-up-5:before { content: "\f286"; }
+.tji-arrow-down-5:before { content: "\f282"; }
+.tji-arrow-left-5:before { content: "\f284"; }
+.tji-arrow-right-5:before { content: "\f285"; }
+
+/* Arrows - long */
+.tji-arrow-long-up:before { content: "\f148"; }
+.tji-arrow-long-down:before { content: "\f128"; }
+.tji-arrow-long-left:before { content: "\f12f"; }
+.tji-arrow-long-right:before { content: "\f138"; }
+
+/* Arrows - style 4 (arrow) */
+.tji-arrow-up-4:before { content: "\f148"; }
+.tji-arrow-down-4:before { content: "\f128"; }
+.tji-arrow-left-4:before { content: "\f12f"; }
+.tji-arrow-right-4:before { content: "\f135"; }
+
+/* Arrows - style 3 */
+.tji-arrow-up-3:before { content: "\f148"; }
+.tji-arrow-down-3:before { content: "\f128"; }
+.tji-arrow-left-3:before { content: "\f12f"; }
+.tji-arrow-right-3:before { content: "\f138"; }
+
+/* Arrows - style 2 */
+.tji-arrow-up-2:before { content: "\f148"; }
+.tji-arrow-down-2:before { content: "\f128"; }
+.tji-arrow-left-2:before { content: "\f12f"; }
+.tji-arrow-right-2:before { content: "\f138"; }
+
+/* Arrows - style 1 (chevron) */
+.tji-arrow-up:before { content: "\f286"; }
+.tji-arrow-down:before { content: "\f282"; }
+.tji-arrow-left:before { content: "\f284"; }
+.tji-arrow-right:before { content: "\f285"; }
+
+/* Math */
+.tji-plus:before { content: "\f4fe"; }
+.tji-minus:before { content: "\f2ea"; }
+
+/* Subtitles / decorative */
+.tji-subtitle:before { content: "\f589"; }
+.tji-subtitle-2:before { content: "\f589"; }
+.tji-subtitle-3:before { content: "\f589"; }
+.tji-subtitle-4:before { content: "\f589"; }
+.tji-subtitle-5:before { content: "\f589"; }
+
+/* Counter / stats */
+.tji-growth:before { content: "\f673"; }
+.tji-hand:before { content: "\f407"; }
+.tji-trophy:before { content: "\f5e7"; }
+.tji-team:before { content: "\f4d0"; }
+
+/* Marquee */
+.tji-marquee:before { content: "\f586"; }
+.tji-marquee-2:before { content: "\f586"; }
+
+/* Action icons */
+.tji-plane:before { content: "\f6b9"; }
+.tji-bell:before { content: "\f18a"; }
+.tji-bell-2:before { content: "\f189"; }
+.tji-play:before { content: "\f4f4"; }
+.tji-home:before { content: "\f425"; }
+
+/* User */
+.tji-user:before { content: "\f4d3"; }
+.tji-budget:before { content: "\f242"; }
+.tji-calendar:before { content: "\f1f6"; }
+.tji-comment:before { content: "\f253"; }
+
+/* Location */
+.tji-location:before { content: "\f3ab"; }
+.tji-location-2:before { content: "\f3ab"; }
+
+/* Chart */
+.tji-chart:before { content: "\f17c"; }
+.tji-chart-2:before { content: "\f17c"; }
+
+/* Services */
+.tji-computer:before { content: "\f6a6"; }
+.tji-development:before { content: "\f2c6"; }
+.tji-network:before { content: "\f40d"; }
+.tji-consulting:before { content: "\f24a"; }
+.tji-cybersecurity:before { content: "\f52f"; }
+.tji-cloud:before { content: "\f2c1"; }
+.tji-cloud-2:before { content: "\f2c1"; }
+.tji-server:before { content: "\f40f"; }
+
+/* Features */
+.tji-hand-2:before { content: "\f414"; }
+.tji-idea:before { content: "\f46b"; }
+.tji-rocket:before { content: "\f845"; }
+.tji-thumbs-up:before { content: "\f407"; }
+.tji-trust:before { content: "\f52f"; }
+.tji-shield:before { content: "\f53f"; }
+.tji-security:before { content: "\f52f"; }
+.tji-speed-meter:before { content: "\f580"; }
+
+/* UI */
+.tji-search:before { content: "\f52a"; }
+.tji-globe:before { content: "\f3ee"; }
+.tji-gear:before { content: "\f3e5"; }
+.tji-spark:before { content: "\f589"; }
+.tji-x-mark:before { content: "\f659"; }
+.tji-award:before { content: "\f154"; }
+.tji-check:before { content: "\f26e"; }
+.tji-check-2:before { content: "\f272"; }
+.tji-check-3:before { content: "\f633"; }
+.tji-check-4:before { content: "\f633"; }
+.tji-clock:before { content: "\f293"; }
+.tji-clock-2:before { content: "\f293"; }
+
+/* Contact */
+.tji-phone:before { content: "\f5c1"; }
+.tji-phone-2:before { content: "\f5b4"; }
+.tji-phone-3:before { content: "\f5c1"; }
+.tji-envelop:before { content: "\f32f"; }
+.tji-envelop-2:before { content: "\f32f"; }
+.tji-chat:before { content: "\f268"; }
+.tji-share:before { content: "\f52e"; }
+
+/* Social media */
+.tji-facebook:before { content: "\f344"; }
+.tji-messenger:before { content: "\f344"; }
+.tji-instagram:before { content: "\f437"; }
+.tji-whatsapp:before { content: "\f618"; }
+.tji-linkedin:before { content: "\f472"; }
+.tji-x-twitter:before { content: "\f8db"; }
+.tji-telegram:before { content: "\f5b3"; }
+.tji-pinterest:before { content: "\f663"; }
+.tji-signal:before { content: "\f5b3"; }
+.tji-tiktok:before { content: "\f6cc"; }
+.tji-threads:before { content: "\f437"; }
+.tji-dribble:before { content: "\f65f"; }
+.tji-apple:before { content: "\f65b"; }
+.tji-google:before { content: "\f3f0"; }
+.tji-youtube:before { content: "\f62b"; }
+.tji-vimeo:before { content: "\f66a"; }
+.tji-github:before { content: "\f3ed"; }
+.tji-discord:before { content: "\f300"; }
+.tji-tumblr:before { content: "\f5ea"; }
+.tji-spotify:before { content: "\f666"; }
+.tji-twitch:before { content: "\f5ee"; }

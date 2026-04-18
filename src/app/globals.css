@@ -1,0 +1,34 @@
+/* Global styles are loaded from public/assets/css/main.css */
+
+/* Remove the tekmino-icon ::after arrow — using Bootstrap chevron instead */
+.mainmenu ul > li.has-dropdown > a::after,
+.mainmenu ul > li.menu-item-has-children > a::after {
+  content: none !important;
+}
+
+/* Remove extra padding that was reserved for the ::after character */
+.mainmenu ul > li.has-dropdown > a,
+.mainmenu ul > li.menu-item-has-children > a {
+  padding-inline-end: 0 !important;
+}
+
+/* Chevron rotation on dropdown hover */
+.mainmenu ul > li.has-dropdown > a .bi-chevron-down,
+.mainmenu ul > li.menu-item-has-children > a .bi-chevron-down {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.mainmenu ul > li.has-dropdown:hover > a .bi-chevron-down,
+.mainmenu ul > li.menu-item-has-children:hover > a .bi-chevron-down {
+  transform: rotate(-180deg);
+}
+
+/* Fix accordion icons — original tekmino-icon font was replaced with Bootstrap Icons */
+.accordion_title::after {
+  font-family: "bootstrap-icons" !important;
+  content: "\f4fe" !important; /* bi-plus */
+}
+.accordion_title:not(.collapsed)::after {
+  content: "\f2ea" !important; /* bi-dash */
+}
